@@ -6,9 +6,7 @@ function App() {
     <div className="min-h-screen bg-[#0f0f0f] text-white flex items-center justify-center relative overflow-hidden px-6">
 
       {/* Right Blob */}
-      <div className="absolute -top-10 right-0 w-96 h-96 bg-green-400/20 rounded-[50%] blur-2xl -z-10">
-        <img src="/right-blob.png" alt="" />
-      </div>
+        <img src="/right-blob.png" alt=""  className="absolute top-0 right-0 w-56 md:w-72 opacity-90 z-10"/>
 
       {/* inner Container div */}
       <div className="relative bg-[#1a1a1a] w-full max-w-5xl rounded-2xl p-10 flex flex-col md:flex-row items-center justify-between shadow-xl relative">
@@ -45,7 +43,12 @@ function App() {
             Learn more
           </button>
 
-
+ {/* Left Blob */}
+        <img
+          src="/big-left.png"
+          alt="left blob"
+          className="absolute bottom-0 left-0 w-56 md:w-72 opacity-10 z-10"
+        />
 
         </div>
 
